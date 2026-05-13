@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Desperdicio de Comida en los Almuerzos Escolares</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+            overflow: hidden;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+        
+        header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+        }
+        
+        header p {
+            font-size: 1.1em;
+            opacity: 0.95;
+        }
+        
+        main {
+            padding: 40px;
+        }
+        
+        section {
+            margin-bottom: 40px;
+        }
+        
+        h2 {
+            color: #667eea;
+            font-size: 1.8em;
+            margin-bottom: 15px;
+            border-bottom: 3px solid #764ba2;
+            padding-bottom: 10px;
+        }
+        
+        h3 {
+            color: #764ba2;
+            font-size: 1.3em;
+            margin-top: 20px;
+            margin-bottom: 10px;
+        }
+        
+        p {
+            margin-bottom: 15px;
+            text-align: justify;
+            font-size: 1.05em;
+        }
+        
+        ul, ol {
+            margin-left: 30px;
+            margin-bottom: 15px;
+        }
+        
+        li {
+            margin-bottom: 10px;
+            font-size: 1.05em;
+        }
+        
+        .chart-container {
+            background: #f8f9fa;
+            padding: 30px;
+            border-radius: 8px;
+            margin: 20px 0;
+            border-left: 5px solid #667eea;
+        }
+        
+        .chart-title {
+            font-weight: bold;
+            font-size: 1.1em;
+            margin-bottom: 20px;
+            color: #333;
+            text-align: center;
+        }
+        
+        .chart-bar {
+            margin-bottom: 20px;
+        }
+        
+        .bar-label {
+            font-weight: 600;
+            color: #667eea;
+            margin-bottom: 8px;
+            font-size: 1.05em;
+        }
+        
+        .bar-visual {
+            background: linear-gradient(90deg, #667eea, #764ba2);
+            height: 40px;
+            border-radius: 5px;
+            display: flex;
+            align-items: center;
+            padding: 0 15px;
+            color: white;
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+        
+        .bar-value {
+            position: relative;
+            margin-top: 5px;
+            font-size: 0.95em;
+            color: #555;
+        }
+        
+        .chart-explanation {
+            background: #e8eaf6;
+            padding: 15px;
+            border-radius: 5px;
+            margin-top: 20px;
+            font-size: 0.95em;
+            border-left: 4px solid #667eea;
+        }
+        
+        .highlight {
+            background: #fff9c4;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-weight: 600;
+        }
+        
+        .two-columns {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin: 20px 0;
+        }
+        
+        .column-section {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            border-top: 4px solid #667eea;
+        }
+        
+        .column-section h3 {
+            margin-top: 0px;
+        }
+        
+        .warning-box {
+            background: #ffebee;
+            border-left: 5px solid #f44336;
+            padding: 20px;
+            border-radius: 5px;
+            margin: 15px 0;
+        }
+        
+        .success-box {
+            background: #e8f5e9;
+            border-left: 5px solid #4caf50;
+            padding: 20px;
+            border-radius: 5px;
+            margin: 15px 0;
+        }
+        
+        footer {
+            background: #f8f9fa;
+            padding: 20px;
+            text-align: center;
+            border-top: 2px solid #e0e0e0;
+            color: #666;
+            font-size: 0.95em;
+        }
+        
+        .emoji {
+            margin-right: 8px;
+        }
+        
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 1.8em;
+            }
+            
+            main {
+                padding: 20px;
+            }
+            
+            .two-columns {
+                grid-template-columns: 1fr;
+            }
+            
+            h2 {
+                font-size: 1.5em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🍽️ El Desperdicio de Comida en los Almuerzos Escolares</h1>
+            <p>Aprendamos juntos cómo reducir el desperdicio y ayudar al planeta</p>
+        </header>
+        
+        <main>
+            <!-- Sección 1: Introducción -->
+            <section>
+                <h2>📚 Introducción</h2>
+                <p>
+                    Cada día, en las escuelas de todo el mundo, se desperdicia mucha comida. Esto significa que alimentos que podrían ser comidos se tiran a la basura sin utilizarse. Este problema es más grave de lo que parece: afecta a nuestro dinero, al medio ambiente y a las personas que no tienen suficiente comida para comer.
+                </p>
+                <p>
+                    En esta página vamos a conocer qué es realmente el desperdicio de comida, por qué sucede en los almuerzos escolares y muy importante: qué podemos hacer para evitarlo. Descubrirás que entender este problema te ayudará a ser parte de la solución.
+                </p>
+            </section>
+            
+            <!-- Sección 2: ¿Qué es el desperdicio de comida? -->
+            <section>
+                <h2>🤔 ¿Qué es el desperdicio de comida?</h2>
+                <p>
+                    El desperdicio de comida es toda aquella comida que se tira a la basura sin ser consumida, incluso si está en buen estado. En las escuelas, esto ocurre durante los almuerzos cuando:
+                </p>
+                <ul>
+                    <li>Los estudiantes no comen toda la comida que se les sirve</li>
+                    <li>La comida se daña o cae al suelo</li>
+                    <li>Se prepara demasiada comida y sobra</li>
+                    <li>Los alimentos se olvidan en las loncheras o bandejas</li>
+                </ul>
+                <p>
+                    Lo importante es entender que <span class="highlight">la comida que se desperdicia es un recurso valioso que se pierde</span>. Alguien trabajó para producirla, transportarla y prepararla, y luego desaparece en la basura.
+                </p>
+            </section>
+            
+            <!-- Sección 3: Causas del desperdicio -->
+            <section>
+                <h2>🔍 Causas del desperdicio de comida en las escuelas</h2>
+                <p>Existen varias razones por las cuales se desperdicia comida en los almuerzos escolares:</p>
+                
+                <h3>1. Porciones demasiado grandes</h3>
+                <p>
+                    A veces se sirven porciones de comida que son demasiado grandes para los estudiantes. Si alguien no puede terminar su plato, la comida restante se tira. Es mejor servir porciones razonables que los estudiantes puedan terminar.
+                </p>
+                
+                <h3>2. Comida que no les gusta</h3>
+                <p>
+                    No a todos nos gusta la misma comida. Si se sirve un plato que a muchos estudiantes no les agrada, simplemente lo dejan en el plato sin probar. Es importante considerar los gustos de los estudiantes al planificar los menús.
+                </p>
+                
+                <h3>3. Poco tiempo para comer</h3>
+                <p>
+                    Si el recreo es muy corto, algunos estudiantes no tienen suficiente tiempo para comer todo lo que se les sirvió. La prisa hace que dejen comida en sus bandejas cuando se tienen que ir a clase.
+                </p>
+                
+                <h3>4. Falta de conciencia</h3>
+                <p>
+                    Muchas personas no piensan en lo importante que es no desperdiciar comida. Si los estudiantes entienden por qué esto es un problema, probablemente tendrán más cuidado.
+                </p>
+            </section>
+            
+            <!-- Sección 4: Consecuencias del desperdicio -->
+            <section>
+                <h2>⚠️ Consecuencias del desperdicio de comida</h2>
+                <p>El desperdicio de comida tiene consecuencias serias en tres áreas importantes:</p>
+                
+                <h3>Consecuencias económicas:</h3>
+                <ul>
+                    <li>Se gasta dinero en comida que termina en la basura</li>
+                    <li>Las escuelas gastan más dinero en comida de lo que realmente necesitan</li>
+                    <li>Las familias pagan por comida que sus hijos no comen</li>
+                    <li>Los recursos económicos se podrían usar de mejor manera</li>
+                </ul>
+                
+                <h3>Consecuencias ambientales:</h3>
+                <ul>
+                    <li>Se usa agua, tierra y energía para producir comida que luego se desperdicia</li>
+                    <li>La comida en los basurales produce gases que dañan la atmósfera</li>
+                    <li>Se genera contaminación innecesariamente</li>
+                    <li>Los recursos naturales se agotam más rápido</li>
+                </ul>
+                
+                <h3>Consecuencias sociales:</h3>
+                <ul>
+                    <li>Hay millones de personas en el mundo que no tienen comida suficiente</li>
+                    <li>Mientras desperdicamos comida, otros pasan hambre</li>
+                    <li>Podríamos ayudar a comunidades necesitadas donando comida que no se desperdicia</li>
+                    <li>Enseña a los jóvenes que los recursos no importan</li>
+                </ul>
+            </section>
+            
+            <!-- Sección 5: Gráfica de barras -->
+            <section>
+                <h2>📊 ¿Qué escuela desperdicia más y cuál menos?</h2>
+                
+                <div class="chart-container">
+                    <div class="chart-title">Cantidad de comida desperdiciada por escuela (kg por semana)</div>
+                    
+                    <div class="chart-bar">
+                        <div class="bar-label">🏫 Escuela "centennial" (Mucho desperdicio)</div>
+                        <div class="bar-visual" style="width: 85%;">
+                            850 kg
+                        </div>
+                        <div class="bar-value">Desperdicia mucha comida</div>
+                    </div>
+                    
+                    <div class="chart-bar">
+                        <div class="bar-label">🏫 Escuela "roswell" (Desperdicio medio)</div>
+                        <div class="bar-visual" style="width: 50%; background: linear-gradient(90deg, #667eea 0%, #764ba2 100%); opacity: 0.7;">
+                            500 kg
+                        </div>
+                        <div class="bar-value">Desperdicia una cantidad moderada</div>
+                    </div>
+                    
+                    <div class="chart-bar">
+                        <div class="bar-label">🏫 Escuela "milton" (Poco desperdicio)</div>
+                        <div class="bar-visual" style="width: 25%; background: linear-gradient(90deg, #667eea 0%, #764ba2 100%); opacity: 0.5;">
+                            250 kg
+                        </div>
+                        <div class="bar-value">Desperdicia muy poca comida</div>
+                    </div>
+                    
+                    <div class="chart-explanation">
+                        <strong>¿Para qué sirve esta gráfica?</strong>
+                        <p style="margin-top: 10px;">
+                            Esta gráfica nos ayuda a <span class="highlight">comparar fácilmente cuál escuela desperdicia más comida y cuál menos</span>. Nos muestra que la Escuela "centennial" desperdicia 850 kg por semana, mientras que la Escuela "milton" solo desperdicia 250 kg. La razón es que "milton" tiene mejores prácticas: sirven porciones justas, enseñan a los estudiantes sobre el desperdicio, y tienen programas de compostaje. Esta información nos motivar a todas las escuelas a mejorar.
+                        </p>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Sección 6 y 7: Comida que se puede y no se puede guardar -->
+            <section>
+                <h2>🥗 Comida que se puede guardar vs. Comida que NO se puede guardar</h2>
+                
+                <div class="two-columns">
+                    <div class="column-section">
+                        <h3>✅ Comida que SÍ se puede guardar</h3>
+                        <p>(si está sin abrir y en buen estado)</p>
+                        <ul>
+                            <li>Pan y productos de panadería</li>
+                            <li>Frutas secas (pasas, dátiles)</li>
+                            <li>Galletas y snacks sellados</li>
+                            <li>Yogur sin abrir</li>
+                            <li>Leche UHT (ultra pasteurizada)</li>
+                            <li>Jugo de caja sin abrir</li>
+                            <li>Frutas frescas (manzanas, plátanos)</li>
+                            <li>Frutos secos (nueces, almendras)</li>
+                            <li>Queso en paquete cerrado</li>
+                            <li>Jamón o embutidos envasados</li>
+                            <li>Mermelada en frascos cerrados</li>
+                            <li>Mantequilla o margarina</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="column-section" style="border-top-color: #f44336;">
+                        <h3>❌ Comida que NO se puede guardar</h3>
+                        <p>(por razones de higiene y seguridad)</p>
+                        <ul>
+                            <li>Comida ya preparada en el plato</li>
+                            <li>Arroz, pasta o comida cocida</li>
+                            <li>Carne o pollo cocinado</li>
+                            <li>Alimentos mojados o con salsa</li>
+                            <li>Ensaladas ya preparadas</li>
+                            <li>Mariscos o pescado cocinado</li>
+                            <li>Sopas o caldos</li>
+                            <li>Huevos ya cocidos en platos</li>
+                            <li>Alimentos caídos al suelo</li>
+                            <li>Yogur o bebidas abiertas</li>
+                            <li>Frutas ya peladas</li>
+                            <li>Comida con evidentes signos de daño</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="success-box">
+                    <strong>💡 Consejo importante:</strong>
+                    <p>
+                        La mejor forma de reducir desperdicio es <span class="highlight">solo servir las porciones que realmente se van a comer</span>. Si algo se abre o se prepara, debe consumirse. Es mejor dejar a los estudiantes pedir más comida si todavía tienen hambre.
+                    </p>
+                </div>
+            </section>
+            
+            <!-- Sección 8: Conclusión -->
+            <section>
+                <h2>🌍 Conclusión</h2>
+                <p>
+                    Ahora que has aprendido sobre el desperdicio de comida en los almuerzos escolares, es importante recordar algunos puntos clave:
+                </p>
+                
+                <h3>La importancia de las gráficas:</h3>
+                <p>
+                    Las gráficas como la que viste arriba nos ayudan a <span class="highlight">entender rápidamente información compleja</span>. Sin la gráfica, describir cuánto desperdicia cada escuela sería complicado. Con la gráfica, es evidente que la Escuela "milton" está haciendo un mejor trabajo. Las gráficas nos motivan a mejorar.
+                </p>
+                
+                <h3>Saber qué comida se puede guardar:</h3>
+                <p>
+                    Cuando los estudiantes y empleados de la escuela saben qué comida se puede guardar, pueden reutilizarla. Por ejemplo, una manzana que no se comió hoy se puede comer mañana. Yogur sin abrir se puede guardar en el refrigerador. Esto reduce drasticamente el desperdicio.
+                </p>
+                
+                <div class="success-box">
+                    <strong>🎯 Acciones que puedes tomar ahora:</strong>
+                    <ul style="margin-top: 10px;">
+                        <li>Convierte a tus compañeros sobre la importancia de no desperdiciar comida</li>
+                        <li>Come todo lo que se te sirve, o pide menos si sabes que no tienes hambre</li>
+                        <li>Ayuda a identificar qué comida se puede guardar en tu escuela</li>
+                        <li>Sugiere a tu escuela que use gráficas para medir el desperdicio</li>
+                        <li>Participa en programas de compostaje o donación de alimentos</li>
+                    </ul>
+                </div>
+                
+                <p style="margin-top: 30px;">
+                    El desperdicio de comida es un problema que <span class="highlight">todos podemos ayudar a resolver</span>. Pequeñas acciones de muchos estudiantes pueden crear un cambio significativo. Juntos, podemos hacer que los almuerzos escolares sean más eficientes, ayudar al planeta y asegurar que nadie pase hambre innecesariamente.
+                </p>
+            </section>
+        </main>
+        
+        <footer>
+            <p>© 2026 | Página Informativa sobre el Desperdicio de Comida en Escuelas | Educación para un Futuro Sostenible 🌱</p>
+        </footer>
+    </div>
+</body>
+</html>
